@@ -323,26 +323,8 @@ def my_model2(n,m,q,c,Q,ins,lim):
     model.resetParams()
 
 
+
 path='ins1.txt'
-
-# #Moshref_JavadiAndLee_model:
-# [maxCapacity, vehicles, nodes, demands]=readFile(path, True)
-# print(len(nodes), vehicles)
-# d=dist(nodes)
-
-# M=0
-
-# for i in range(1, len(d)-1):
-#     M+=max(d[i])
-
-# a=d[0]
-# a.sort()
-# a.reverse()
-
-# for i in range(vehicles-1):
-#     M+=a[i]
-
-# Moshref_JavadiAndLee_model(len(nodes)-2,vehicles,demands,d,maxCapacity,M,1,10)
 
 #My model:
 [maxCapacity, vehicles, nodes, demands]=readFile(path, False)
